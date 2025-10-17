@@ -32,7 +32,7 @@ const DesktopNavbar: React.FC = () => {
                 {isDropdownOpen && (
                     <div className="absolute right-0 mt-2 w-32 bg-white border rounded-md shadow-lg z-10">
                         <NavLink
-                            to="/logout"
+                            to="/login"
                             className="flex items-center gap-2 px-4 py-2 hover:bg-gray-100 text-red-500"
                         >
                             <LogOut size={16} /> Çıkış

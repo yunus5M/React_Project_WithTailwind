@@ -37,7 +37,7 @@ const MobileNavbar: React.FC = () => {
                         </button>
                         {isUserDropdownOpen && (
                             <NavLink
-                                to="/logout"
+                                to="/login"
                                 className="flex items-center gap-2 px-4 py-2 mt-1 bg-white border rounded shadow hover:bg-gray-100 text-red-500"
                             >
                                 <LogOut size={16} /> Çıkış
