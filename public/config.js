@@ -1,0 +1,4 @@
+window.RUNTIME_CONFIG = {
+    API_URL_MAIN: "http://212.108.107.144:3006/api/",
+    QUALITY_DEPARTMENT_ID: 1
+};
